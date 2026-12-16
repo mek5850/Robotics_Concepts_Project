@@ -1,4 +1,4 @@
-#Robot Explores a Maze, Maps It, Then Drives Around
+##Robotics Concepts Project
 
 A small two wheeled robot with a lidar gets dropped into a maze it has never seen. It drives around on its own until it has mapped the whole
 thing, then uses that map to plan routes and drive to 5 goal spots. The robot never gets told where it actually is or what the real maze looks like. It has
