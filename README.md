@@ -1,10 +1,7 @@
 # ME 556 Final Project: Robot Explores a Maze, Maps It, Then Drives Around
 
-This is my final project for ME 556. A small two-wheeled robot with a lidar gets dropped
-into a maze it has never seen. It drives around on its own until it has mapped the whole
-thing, then uses that map to plan routes and drive to 5 goal spots.
-
-The robot never gets told where it actually is or what the real maze looks like. It has
+A small two wheeled robot with a lidar gets dropped into a maze it has never seen. It drives around on its own until it has mapped the whole
+thing, then uses that map to plan routes and drive to 5 goal spots. The robot never gets told where it actually is or what the real maze looks like. It has
 to figure that out from its own noisy sensors. The real positions are only used at the
 end to grade how well it did.
 
@@ -74,13 +71,5 @@ It passed all 3 goals on both mazes:
 | RRT* paths within 10% of A* | yes (worst +0.5%) | yes (worst -2.8%) |
 | Reach each goal within 0.2 m, no crashes | yes (worst 0.08 m, 0 crashes) | yes (worst 0.05 m, 0 crashes) |
 
-RRT* sometimes comes out *shorter* than A*. That's because A* can only move in 8
-directions on the grid, so its paths zig-zag a little, while RRT* paths get straightened out.
+RRT* sometimes comes out shorter than A*. That's because A* can only move in 8 directions on the grid, so its paths zig-zag a little, while RRT* paths get straightened out.
 
-## Making the video
-
-```bash
-python make_video.py --world 1
-```
-
-This saves `results/world1/demo.mp4`. It takes 5 to 8 minutes. (It needs the `imageio-ffmpeg` package, which is in `requirements.txt`.)
