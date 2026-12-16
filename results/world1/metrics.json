@@ -1,0 +1,92 @@
+{
+  "world": "world1",
+  "seed": 0,
+  "mode": "graphslam",
+  "exploration_time_s": 114.26666666666274,
+  "keyframes": 128,
+  "edges": {
+    "odom": 127,
+    "scan": 127,
+    "loop": 54
+  },
+  "rejected_loop_closures": 0,
+  "rms_error_m": {
+    "slam": 0.03694981201354825,
+    "noloop": 0.07449796533197528,
+    "ekf": 0.18708959205458442
+  },
+  "collisions_exploration": 0,
+  "collisions_total": 0,
+  "pairs": [
+    {
+      "plan_time": 2.198472023010254,
+      "collisions": 0.0,
+      "loc_rms": 0.04648456604476992,
+      "goal": [
+        8.25,
+        6.75
+      ],
+      "len_astar": 11.585926123380425,
+      "len_rrt": 10.841585998766801,
+      "goal_error": 0.036039123091711714,
+      "ratio": 0.9357548014127638
+    },
+    {
+      "plan_time": 0.0780344009399414,
+      "collisions": 0.0,
+      "loc_rms": 0.05339185914263173,
+      "goal": [
+        0.75,
+        6.75
+      ],
+      "len_astar": 7.476962123477133,
+      "len_rrt": 7.484870573665857,
+      "goal_error": 0.03163603217830327,
+      "ratio": 1.0010577090077657
+    },
+    {
+      "plan_time": 2.7302610874176025,
+      "collisions": 0.0,
+      "loc_rms": 0.05101309071951317,
+      "goal": [
+        8.25,
+        0.75
+      ],
+      "len_astar": 12.961597600656122,
+      "len_rrt": 12.543213982446254,
+      "goal_error": 0.10167275560063592,
+      "ratio": 0.9677212924594505
+    },
+    {
+      "plan_time": 2.4926109313964844,
+      "collisions": 0.0,
+      "loc_rms": 0.059801766573082345,
+      "goal": [
+        3.75,
+        3.75
+      ],
+      "len_astar": 10.437688720361525,
+      "len_rrt": 9.834327768005865,
+      "goal_error": 0.02368306406967289,
+      "ratio": 0.9421940078382831
+    },
+    {
+      "plan_time": 0.0696251392364502,
+      "collisions": 0.0,
+      "loc_rms": 0.023543239733290883,
+      "goal": [
+        0.75,
+        3.75
+      ],
+      "len_astar": 3.030130579800374,
+      "len_rrt": 3.0419436990231565,
+      "goal_error": 0.050071788449707264,
+      "ratio": 1.0038985512048662
+    }
+  ],
+  "criteria_pass": {
+    "slam_rms": true,
+    "rrt_vs_astar": true,
+    "goals_no_collision": true
+  }
+}

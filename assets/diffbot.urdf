@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+
+<robot name="diffbot">
+  <material name="blue"><color rgba="0.15 0.35 0.8 1"/></material>
+  <material name="black"><color rgba="0.1 0.1 0.1 1"/></material>
+  <material name="grey"><color rgba="0.6 0.6 0.6 1"/></material>
+  <material name="red"><color rgba="0.85 0.2 0.2 1"/></material>
+
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0.02"/>
+      <mass value="2.0"/>
+      <inertia ixx="0.0091" iyy="0.0161" izz="0.0231" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.02"/>
+      <geometry><box size="0.30 0.22 0.08"/></geometry>
+      <material name="blue"/>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.09"/>
+      <geometry><cylinder radius="0.04" length="0.06"/></geometry>
+      <material name="red"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.02"/>
+      <geometry><box size="0.30 0.22 0.08"/></geometry>
+    </collision>
+  </link>
+
+  <link name="left_wheel">
+    <inertial>
+      <mass value="0.2"/>
+      <inertia ixx="0.00014" iyy="0.00014" izz="0.00025" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual><geometry><cylinder radius="0.05" length="0.03"/></geometry><material name="black"/></visual>
+    <collision><geometry><cylinder radius="0.05" length="0.03"/></geometry></collision>
+  </link>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/><child link="left_wheel"/>
+    <origin xyz="0 0.13 0" rpy="-1.5707963 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <link name="right_wheel">
+    <inertial>
+      <mass value="0.2"/>
+      <inertia ixx="0.00014" iyy="0.00014" izz="0.00025" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual><geometry><cylinder radius="0.05" length="0.03"/></geometry><material name="black"/></visual>
+    <collision><geometry><cylinder radius="0.05" length="0.03"/></geometry></collision>
+  </link>
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/><child link="right_wheel"/>
+    <origin xyz="0 -0.13 0" rpy="-1.5707963 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+
+  <link name="front_caster">
+    <inertial><mass value="0.05"/><inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><geometry><sphere radius="0.025"/></geometry><material name="grey"/></visual>
+    <collision><geometry><sphere radius="0.025"/></geometry></collision>
+  </link>
+  <joint name="front_caster_joint" type="fixed">
+    <parent link="base_link"/><child link="front_caster"/>
+    <origin xyz="0.11 0 -0.025"/>
+  </joint>
+
+  <link name="rear_caster">
+    <inertial><mass value="0.05"/><inertia ixx="0.00001" iyy="0.00001" izz="0.00001" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><geometry><sphere radius="0.025"/></geometry><material name="grey"/></visual>
+    <collision><geometry><sphere radius="0.025"/></geometry></collision>
+  </link>
+  <joint name="rear_caster_joint" type="fixed">
+    <parent link="base_link"/><child link="rear_caster"/>
+    <origin xyz="-0.11 0 -0.025"/>
+  </joint>
+</robot>
