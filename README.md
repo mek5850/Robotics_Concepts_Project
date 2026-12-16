@@ -52,7 +52,7 @@ When it finishes it prints whether it passed my 3 goals, and saves some plots in
 | `autonav/plotting.py` | Makes the plots |
 | `autonav/config.py` | All the settings in one place |
 
-## Results
+## Results  
 
 It passed all 3 goals on both mazes:
 
