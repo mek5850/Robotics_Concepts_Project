@@ -9,12 +9,12 @@ end to grade how well it did.
 
 You need Python 3.10, 3.11 or 3.12.
 
+The line below allows the robot to run the first maze and takes about a minute. 
 ```bash
-pip install -r requirements.txt
 python run_project.py --world 1
 ```
 
-That runs the first maze and takes about a minute. Some other ways to run it:
+Some other ways to run it:
 
 ```bash
 python run_project.py --world 2                    # the second, bigger maze
