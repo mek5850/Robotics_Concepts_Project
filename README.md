@@ -9,16 +9,11 @@ end to grade how well it did.
 
 You need Python 3.10, 3.11 or 3.12.
 
-The line below allows the robot to run the first maze and takes about a minute. 
+The line below allows the robot to run the  mazes and takes about a minute. 
 ```bash
 python run_project.py --world 1
-```
-
-Some other ways to run it:
-
-```bash
-python run_project.py --world 2                    # the second, bigger maze
-python run_project.py --world 1 --gui --realtime   # watch the robot in a 3D window
+python run_project.py --world 2  # bigger maze
+python run_project.py --world 1 --gui --realtime   # watch the robot :)
 ```
 When it finishes it prints whether it passed my 3 goals, and saves some plots in
 `results/world1/` (or `world2`):
