@@ -1,4 +1,4 @@
-##Robotics Concepts Project
+**Robotics Concepts Project**
 
 A small two wheeled robot with a lidar gets dropped into a maze it has never seen. It drives around on its own until it has mapped the whole
 thing, then uses that map to plan routes and drive to 5 goal spots. The robot never gets told where it actually is or what the real maze looks like. It has
@@ -20,10 +20,6 @@ That runs the first maze and takes about a minute. Some other ways to run it:
 python run_project.py --world 2                    # the second, bigger maze
 python run_project.py --world 1 --gui --realtime   # watch the robot in a 3D window
 ```
-
-If installing pybullet fails, try conda instead:
-`conda install -c conda-forge pybullet numpy scipy matplotlib`
-
 When it finishes it prints whether it passed my 3 goals, and saves some plots in
 `results/world1/` (or `world2`):
 
