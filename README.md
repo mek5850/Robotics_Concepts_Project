@@ -23,7 +23,8 @@ When it finishes it prints whether it passed my 3 goals, and saves some plots in
 - `paths.png`: the routes it planned and drove
 - `metrics.json`: all the numbers
 
-## How it works (in order)
+  
+## How it works
 
 1. **Explore.** The robot looks for "frontiers" (edges between the explored and unexplored parts of the map) and drives to the closest one. It repeats this until nothing is left to explore.
 2. **Keep track of where it is.** An EKF combines the wheel encoders and the gyro to estimate how far the robot has moved.
