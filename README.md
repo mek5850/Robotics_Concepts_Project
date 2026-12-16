@@ -51,7 +51,6 @@ When it finishes it prints whether it passed my 3 goals, and saves some plots in
 | `autonav/pure_pursuit.py` | Path following |
 | `autonav/plotting.py` | Makes the plots |
 | `autonav/config.py` | All the settings in one place |
-| `make_video.py` | Records a demo video |
 
 ## Results
 
